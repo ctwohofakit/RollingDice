@@ -11,7 +11,7 @@ import SwiftUI
 struct RollingDiceApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            DiceView()
         }
     }
 }
